@@ -1,0 +1,501 @@
+student_id,gender,age,parental_education,internet_access,extra_tutoring,activities,study_hours_per_day,attendance_percentage,previous_score,sleep_hours,health_score,final_score,result
+STU0001,Male,16,High School,No,No,Yes,8.2,85.6,47.7,8.4,3,55.4,Fail
+STU0002,Female,17,Master's,Yes,Yes,No,3.0,63.6,38.7,5.5,2,53.5,Fail
+STU0003,Female,15,Bachelor's,Yes,Yes,No,3.4,90.2,59.2,7.9,4,67.4,Pass
+STU0004,Female,15,Some College,Yes,Yes,No,2.5,65.2,67.4,7.7,4,60.1,Pass
+STU0005,Male,15,High School,Yes,No,No,4.5,86.6,63.6,6.8,4,61.9,Pass
+STU0006,Male,15,Bachelor's,Yes,No,No,5.9,87.5,58.8,7.4,4,62.5,Pass
+STU0007,Male,18,Bachelor's,Yes,No,Yes,7.0,71.6,50.8,8.2,3,51.5,Fail
+STU0008,Female,15,Some College,Yes,No,Yes,4.8,87.0,74.1,8.0,7,70.2,Pass
+STU0009,Female,18,Master's,Yes,Yes,Yes,4.4,83.1,45.2,5.6,9,43.2,Fail
+STU0010,Female,18,Bachelor's,Yes,No,Yes,5.3,73.5,76.6,8.0,5,74.2,Pass
+STU0011,Male,15,High School,Yes,No,No,3.3,67.9,50.0,6.9,4,34.9,Fail
+STU0012,Female,15,Some College,No,No,No,9.2,56.4,53.7,7.1,2,57.6,Fail
+STU0013,Female,16,High School,Yes,Yes,No,1.8,84.2,43.0,7.1,2,34.6,Fail
+STU0014,Male,17,Bachelor's,Yes,No,Yes,5.4,61.2,57.5,6.8,5,59.3,Fail
+STU0015,Male,15,High School,Yes,Yes,No,9.0,81.1,79.6,8.4,7,76.7,Pass
+STU0016,Male,16,Bachelor's,Yes,Yes,No,5.0,76.8,72.7,6.9,10,55.7,Fail
+STU0017,Male,16,Bachelor's,Yes,No,No,4.6,88.1,79.7,5.7,10,71.8,Pass
+STU0018,Female,17,Master's,Yes,No,No,4.3,76.4,72.8,6.5,9,60.2,Pass
+STU0019,Male,18,Some College,Yes,Yes,Yes,4.6,76.0,48.4,7.2,7,59.6,Fail
+STU0020,Male,15,Bachelor's,Yes,Yes,Yes,7.7,88.8,60.0,8.5,5,66.8,Pass
+STU0021,Female,17,High School,Yes,No,Yes,1.0,84.0,53.3,7.7,10,49.4,Fail
+STU0022,Male,15,Bachelor's,No,No,Yes,8.1,83.8,85.0,6.0,10,68.2,Pass
+STU0023,Male,16,High School,No,No,Yes,2.2,85.6,47.0,10.0,10,40.0,Fail
+STU0024,Male,16,Some College,Yes,No,No,4.5,61.6,78.4,7.3,6,59.1,Fail
+STU0025,Male,18,Bachelor's,Yes,No,No,4.1,89.1,78.4,8.5,3,71.6,Pass
+STU0026,Female,16,High School,Yes,Yes,No,6.2,87.3,92.4,6.8,5,89.9,Pass
+STU0027,Male,16,High School,Yes,No,No,1.8,67.8,58.9,7.6,8,41.8,Fail
+STU0028,Female,17,Bachelor's,No,No,Yes,5.9,77.1,75.7,8.0,1,71.4,Pass
+STU0029,Female,15,Bachelor's,Yes,Yes,No,9.0,79.5,99.2,8.5,1,68.9,Pass
+STU0030,Male,15,Bachelor's,Yes,No,Yes,2.3,78.4,55.7,8.3,7,41.3,Fail
+STU0031,Female,17,Bachelor's,Yes,Yes,Yes,5.4,84.0,42.0,8.0,5,44.8,Fail
+STU0032,Male,18,Some College,Yes,No,Yes,3.7,97.2,36.8,6.6,5,31.6,Fail
+STU0033,Male,15,Some College,Yes,No,Yes,5.9,93.0,75.7,6.3,1,51.1,Fail
+STU0034,Female,16,Some College,Yes,No,Yes,5.0,64.3,36.8,7.4,9,48.0,Fail
+STU0035,Female,15,High School,Yes,No,Yes,3.7,87.5,59.4,8.1,1,48.9,Fail
+STU0036,Female,16,Master's,Yes,No,Yes,6.0,95.9,71.6,6.7,5,70.4,Pass
+STU0037,Male,18,Bachelor's,Yes,No,No,8.6,84.6,67.8,8.3,10,77.0,Pass
+STU0038,Male,17,Some College,Yes,No,Yes,4.6,93.1,71.4,8.7,9,66.3,Pass
+STU0039,Female,15,Some College,Yes,Yes,Yes,6.4,100.0,68.3,5.9,4,71.2,Pass
+STU0040,Male,17,Master's,Yes,No,Yes,2.4,92.3,84.2,6.0,8,66.7,Pass
+STU0041,Male,15,High School,Yes,Yes,No,3.1,83.0,50.7,6.8,6,40.1,Fail
+STU0042,Female,16,Bachelor's,Yes,No,Yes,5.9,92.5,54.8,7.4,3,64.8,Pass
+STU0043,Male,17,Some College,Yes,No,Yes,8.0,81.7,53.4,6.4,4,52.7,Fail
+STU0044,Female,15,Bachelor's,Yes,No,Yes,5.7,80.3,77.5,8.6,2,58.9,Fail
+STU0045,Male,16,High School,No,Yes,Yes,4.4,75.8,78.5,7.5,1,59.9,Fail
+STU0046,Female,17,Master's,Yes,Yes,Yes,5.0,98.8,71.8,7.0,8,63.0,Pass
+STU0047,Male,17,Master's,Yes,No,Yes,2.5,70.2,82.8,5.3,1,57.8,Fail
+STU0048,Female,15,Bachelor's,Yes,Yes,Yes,6.2,98.4,47.3,5.4,1,57.4,Fail
+STU0049,Female,15,Bachelor's,Yes,Yes,Yes,6.8,86.0,90.0,7.3,4,81.4,Pass
+STU0050,Male,15,Master's,Yes,Yes,Yes,4.1,63.2,87.8,4.4,10,66.2,Pass
+STU0051,Female,16,Bachelor's,Yes,No,No,4.1,84.4,76.0,8.2,10,62.7,Pass
+STU0052,Female,15,High School,No,No,No,5.5,54.8,91.7,6.8,6,76.2,Pass
+STU0053,Female,17,Bachelor's,Yes,Yes,Yes,4.1,87.5,40.2,10.0,9,56.3,Fail
+STU0054,Female,17,Bachelor's,Yes,Yes,Yes,4.9,90.6,57.1,9.8,1,75.1,Pass
+STU0055,Female,15,Some College,Yes,Yes,No,9.2,72.9,54.0,6.8,7,73.6,Pass
+STU0056,Female,15,Bachelor's,No,No,Yes,4.5,81.5,75.8,6.9,10,73.5,Pass
+STU0057,Male,18,Master's,Yes,No,Yes,4.3,100.0,49.2,8.2,5,42.7,Fail
+STU0058,Male,17,Master's,No,Yes,No,3.7,73.9,76.4,9.0,8,73.1,Pass
+STU0059,Male,16,Some College,Yes,Yes,Yes,6.5,67.3,85.6,5.0,7,72.8,Pass
+STU0060,Male,18,High School,No,Yes,Yes,4.6,97.8,75.4,4.9,4,57.8,Fail
+STU0061,Male,15,Master's,Yes,No,Yes,3.7,100.0,69.3,6.3,4,62.5,Pass
+STU0062,Male,15,Bachelor's,No,No,No,7.6,80.0,50.2,7.7,6,63.6,Pass
+STU0063,Female,17,High School,Yes,Yes,Yes,7.8,92.1,52.3,7.6,6,64.9,Pass
+STU0064,Male,15,Master's,No,Yes,No,3.8,96.1,83.7,8.3,9,65.8,Pass
+STU0065,Male,16,Master's,Yes,Yes,No,1.3,71.1,76.7,5.6,5,66.9,Pass
+STU0066,Female,17,Some College,Yes,No,Yes,7.0,74.2,64.4,4.2,8,56.1,Fail
+STU0067,Male,15,Bachelor's,Yes,Yes,Yes,3.6,94.8,58.7,8.0,5,59.9,Fail
+STU0068,Female,17,Some College,Yes,No,Yes,6.6,100.0,34.6,6.0,2,43.1,Fail
+STU0069,Male,15,High School,Yes,No,Yes,1.1,86.8,48.9,4.6,6,39.1,Fail
+STU0070,Female,15,Some College,Yes,Yes,Yes,6.8,69.4,93.7,7.2,9,86.2,Pass
+STU0071,Female,15,Bachelor's,Yes,Yes,No,2.6,100.0,45.8,8.0,3,40.8,Fail
+STU0072,Male,16,High School,Yes,Yes,No,6.5,73.6,67.8,6.9,1,77.3,Pass
+STU0073,Male,16,Some College,No,No,No,5.0,76.0,80.1,6.5,1,46.3,Fail
+STU0074,Female,17,Some College,Yes,No,Yes,3.1,84.1,46.2,6.8,3,39.1,Fail
+STU0075,Female,15,Some College,No,No,No,4.2,98.6,67.8,6.6,10,62.4,Pass
+STU0076,Female,15,Master's,Yes,No,No,6.4,90.2,79.1,5.4,5,75.4,Pass
+STU0077,Female,16,Some College,Yes,Yes,No,5.2,85.0,65.2,6.1,3,59.5,Fail
+STU0078,Male,15,Some College,No,No,Yes,6.2,85.6,100.0,7.6,9,78.1,Pass
+STU0079,Male,16,Bachelor's,Yes,No,No,9.0,80.5,40.0,7.4,8,59.9,Fail
+STU0080,Male,15,Some College,Yes,Yes,Yes,1.9,86.7,80.9,7.2,3,60.4,Pass
+STU0081,Female,17,High School,Yes,No,Yes,8.2,49.6,62.4,5.8,9,72.1,Pass
+STU0082,Female,15,Some College,Yes,No,Yes,5.2,76.4,76.6,6.8,6,70.9,Pass
+STU0083,Male,15,High School,Yes,No,No,3.2,82.9,71.6,4.4,7,63.5,Pass
+STU0084,Male,18,High School,No,No,No,2.3,66.2,54.0,7.2,4,34.8,Fail
+STU0085,Male,16,Some College,No,No,Yes,4.6,84.6,68.4,8.7,4,56.9,Fail
+STU0086,Male,15,Some College,Yes,No,Yes,6.8,77.5,37.1,5.2,2,42.5,Fail
+STU0087,Female,15,Master's,Yes,Yes,Yes,4.7,100.0,74.0,6.3,5,61.0,Pass
+STU0088,Female,18,Some College,Yes,Yes,Yes,8.0,98.9,69.5,7.4,8,75.2,Pass
+STU0089,Female,18,Bachelor's,Yes,No,Yes,2.1,74.4,74.6,8.5,7,55.4,Fail
+STU0090,Male,16,Bachelor's,Yes,Yes,Yes,5.0,78.2,80.9,6.5,7,76.2,Pass
+STU0091,Male,18,High School,Yes,Yes,No,2.5,79.1,70.5,6.2,6,49.1,Fail
+STU0092,Female,17,Bachelor's,Yes,No,Yes,5.7,74.6,67.2,4.6,3,73.0,Pass
+STU0093,Female,18,High School,No,No,Yes,6.8,82.3,51.8,7.1,5,45.0,Fail
+STU0094,Female,17,Master's,Yes,No,Yes,4.2,70.9,54.3,9.5,1,54.2,Fail
+STU0095,Female,16,High School,Yes,No,No,1.0,66.4,82.8,7.3,7,64.2,Pass
+STU0096,Female,16,Some College,Yes,Yes,No,5.4,87.5,86.5,7.0,9,70.5,Pass
+STU0097,Female,16,High School,Yes,Yes,No,5.9,87.6,61.4,7.4,1,65.5,Pass
+STU0098,Male,16,Master's,Yes,Yes,Yes,5.8,70.3,65.7,7.0,2,53.7,Fail
+STU0099,Male,16,Some College,No,No,No,7.5,90.7,51.4,6.0,3,65.1,Pass
+STU0100,Male,17,Bachelor's,Yes,No,Yes,2.9,72.4,82.6,8.0,3,63.0,Pass
+STU0101,Male,17,High School,No,Yes,No,6.4,83.0,75.0,7.3,8,62.8,Pass
+STU0102,Female,16,Bachelor's,Yes,No,No,7.4,89.8,94.1,7.0,7,78.1,Pass
+STU0103,Male,18,High School,Yes,No,No,1.4,79.6,51.8,5.8,6,49.4,Fail
+STU0104,Female,15,Master's,Yes,No,No,5.6,85.5,59.3,8.6,10,58.3,Fail
+STU0105,Female,16,High School,Yes,No,No,4.0,73.8,68.5,7.8,10,53.1,Fail
+STU0106,Male,18,High School,No,Yes,Yes,4.8,77.6,74.7,6.3,4,59.5,Fail
+STU0107,Male,15,High School,No,No,No,5.7,77.5,61.8,8.2,9,47.7,Fail
+STU0108,Female,16,Some College,Yes,No,Yes,4.0,71.0,51.9,6.4,1,60.9,Pass
+STU0109,Male,16,Bachelor's,Yes,No,Yes,3.6,77.9,78.2,6.1,2,56.6,Fail
+STU0110,Male,17,High School,Yes,No,Yes,5.1,61.4,75.8,6.1,4,66.7,Pass
+STU0111,Male,15,Bachelor's,No,No,Yes,2.8,74.1,51.3,4.9,3,45.3,Fail
+STU0112,Male,15,Some College,Yes,No,Yes,2.8,76.6,85.3,7.6,1,53.8,Fail
+STU0113,Female,18,Some College,Yes,Yes,Yes,6.4,76.9,82.6,4.8,5,71.1,Pass
+STU0114,Female,17,Some College,Yes,No,Yes,2.7,77.1,67.0,5.5,7,60.6,Pass
+STU0115,Female,17,Some College,Yes,No,No,6.3,79.3,66.2,4.5,2,56.8,Fail
+STU0116,Female,17,Bachelor's,Yes,No,Yes,5.9,85.8,73.3,6.9,5,75.3,Pass
+STU0117,Female,17,High School,Yes,Yes,Yes,1.5,90.5,52.1,6.8,6,55.9,Fail
+STU0118,Male,15,High School,No,Yes,No,3.6,72.2,65.5,6.6,7,62.9,Pass
+STU0119,Female,15,Master's,Yes,Yes,Yes,7.4,65.6,32.7,5.7,1,45.1,Fail
+STU0120,Female,16,Master's,Yes,No,No,3.0,67.5,78.1,5.6,7,54.1,Fail
+STU0121,Female,16,Some College,No,No,No,4.1,74.2,41.6,7.6,4,36.8,Fail
+STU0122,Female,17,Some College,Yes,Yes,No,5.9,75.8,87.6,6.3,8,76.4,Pass
+STU0123,Male,17,Bachelor's,No,No,No,6.6,70.8,60.0,7.4,4,61.4,Pass
+STU0124,Male,17,Some College,Yes,No,Yes,4.5,64.4,61.8,5.9,6,36.6,Fail
+STU0125,Male,16,High School,Yes,No,No,3.8,74.5,55.6,7.2,9,51.4,Fail
+STU0126,Male,18,High School,No,No,Yes,7.8,82.2,60.7,8.6,5,60.6,Pass
+STU0127,Female,18,Bachelor's,Yes,No,Yes,8.5,87.1,86.3,7.7,4,75.2,Pass
+STU0128,Female,16,Bachelor's,Yes,No,No,7.0,73.3,27.7,6.5,8,55.8,Fail
+STU0129,Male,16,High School,Yes,Yes,Yes,5.2,75.0,84.2,7.3,9,75.0,Pass
+STU0130,Female,16,High School,Yes,No,No,3.4,68.9,70.1,6.7,4,65.2,Pass
+STU0131,Male,16,High School,Yes,No,No,3.3,79.6,46.9,7.0,3,41.7,Fail
+STU0132,Male,16,Bachelor's,Yes,No,No,6.0,69.8,48.9,6.6,8,61.3,Pass
+STU0133,Male,16,High School,No,No,No,5.8,86.9,90.1,6.8,5,82.6,Pass
+STU0134,Male,17,High School,Yes,No,Yes,7.8,58.6,50.8,7.3,2,62.8,Pass
+STU0135,Female,17,Bachelor's,Yes,Yes,Yes,6.3,75.7,47.7,5.8,10,49.2,Fail
+STU0136,Male,17,High School,Yes,No,No,2.0,83.6,82.1,5.8,9,59.1,Fail
+STU0137,Female,17,Bachelor's,No,Yes,Yes,7.1,82.2,70.1,5.3,3,62.7,Pass
+STU0138,Female,16,High School,Yes,Yes,No,3.0,100.0,50.9,5.1,2,51.9,Fail
+STU0139,Male,18,High School,No,No,No,4.2,84.2,68.2,5.5,1,58.0,Fail
+STU0140,Female,15,High School,Yes,No,No,5.5,68.0,49.6,7.2,8,44.1,Fail
+STU0141,Female,16,Bachelor's,Yes,Yes,Yes,9.0,78.9,81.5,5.9,3,77.6,Pass
+STU0142,Male,15,Master's,Yes,No,Yes,11.2,58.7,80.9,7.6,7,64.7,Pass
+STU0143,Female,18,Bachelor's,Yes,No,Yes,6.2,79.0,73.0,7.0,1,75.3,Pass
+STU0144,Male,17,Some College,Yes,Yes,Yes,4.6,70.0,70.4,4.6,1,54.7,Fail
+STU0145,Male,18,Bachelor's,Yes,No,No,6.1,91.0,91.4,7.8,9,78.5,Pass
+STU0146,Male,16,High School,No,No,Yes,6.8,73.4,65.0,8.0,8,57.5,Fail
+STU0147,Female,17,Some College,Yes,No,Yes,4.4,78.6,47.3,5.8,3,55.3,Fail
+STU0148,Female,16,Master's,Yes,Yes,Yes,8.6,72.4,71.7,7.5,6,51.9,Fail
+STU0149,Male,17,High School,Yes,Yes,No,5.5,100.0,96.3,6.0,3,76.5,Pass
+STU0150,Male,15,High School,Yes,No,No,6.0,76.1,49.8,7.1,4,49.7,Fail
+STU0151,Female,15,High School,Yes,No,Yes,6.3,100.0,59.6,5.5,1,52.0,Fail
+STU0152,Male,15,High School,Yes,Yes,Yes,5.8,89.8,71.2,4.8,5,78.1,Pass
+STU0153,Male,18,High School,Yes,No,Yes,6.7,85.8,64.2,6.5,1,51.0,Fail
+STU0154,Female,16,Bachelor's,Yes,Yes,Yes,3.8,84.4,50.3,6.9,1,57.1,Fail
+STU0155,Female,18,Some College,Yes,No,No,3.9,84.7,81.8,6.5,10,69.6,Pass
+STU0156,Male,15,Master's,Yes,Yes,No,2.8,56.9,99.8,5.6,7,85.4,Pass
+STU0157,Female,16,Bachelor's,No,No,Yes,5.9,76.7,67.9,6.5,6,55.3,Fail
+STU0158,Female,15,Some College,No,Yes,Yes,6.6,90.1,51.4,7.3,2,48.9,Fail
+STU0159,Male,18,Some College,Yes,Yes,No,5.9,79.4,41.8,6.9,2,58.3,Fail
+STU0160,Female,18,Some College,No,Yes,Yes,8.3,63.1,68.9,7.2,7,70.6,Pass
+STU0161,Male,18,Bachelor's,Yes,Yes,No,5.0,79.4,81.6,6.2,1,55.9,Fail
+STU0162,Female,15,Some College,Yes,No,Yes,6.3,100.0,72.1,8.4,2,60.5,Pass
+STU0163,Female,16,Bachelor's,Yes,No,Yes,2.8,95.0,65.0,5.6,8,60.1,Pass
+STU0164,Female,16,Some College,Yes,Yes,Yes,4.2,79.3,56.2,7.6,6,62.3,Pass
+STU0165,Male,15,Bachelor's,Yes,No,Yes,6.4,91.4,48.6,8.4,2,48.7,Fail
+STU0166,Female,16,Some College,No,No,No,6.7,75.6,77.5,7.6,7,43.2,Fail
+STU0167,Male,15,Some College,Yes,No,Yes,4.4,59.6,78.7,6.8,4,65.5,Pass
+STU0168,Male,16,Master's,Yes,No,Yes,4.9,68.9,41.8,6.4,2,36.6,Fail
+STU0169,Male,17,Bachelor's,Yes,Yes,Yes,2.0,98.8,88.8,8.2,6,54.8,Fail
+STU0170,Female,17,High School,No,No,Yes,4.3,76.7,73.6,5.3,9,36.0,Fail
+STU0171,Female,18,Master's,Yes,No,Yes,6.8,77.1,86.0,5.8,9,82.7,Pass
+STU0172,Male,17,Some College,Yes,Yes,Yes,6.2,76.4,44.9,6.5,8,55.2,Fail
+STU0173,Female,17,Master's,Yes,No,No,6.0,100.0,44.5,8.5,3,52.2,Fail
+STU0174,Male,17,Bachelor's,Yes,Yes,Yes,5.1,99.5,62.8,7.5,3,73.4,Pass
+STU0175,Female,15,Some College,No,No,Yes,5.0,100.0,72.5,5.8,2,64.2,Pass
+STU0176,Male,17,High School,No,Yes,No,3.7,78.1,91.9,6.6,5,81.3,Pass
+STU0177,Female,17,Some College,Yes,No,Yes,6.4,83.5,75.6,6.3,4,54.3,Fail
+STU0178,Male,18,Some College,No,No,No,5.8,61.8,61.4,6.1,7,54.5,Fail
+STU0179,Female,17,Bachelor's,Yes,No,Yes,6.0,97.7,49.6,8.2,4,42.3,Fail
+STU0180,Male,17,Some College,No,Yes,No,3.9,66.0,83.5,5.4,9,64.2,Pass
+STU0181,Male,16,High School,Yes,No,No,1.0,82.6,50.5,8.9,2,39.3,Fail
+STU0182,Male,18,Bachelor's,Yes,No,No,7.2,66.8,89.4,8.0,6,81.0,Pass
+STU0183,Female,18,Master's,Yes,No,No,4.0,72.9,60.7,8.3,7,58.2,Fail
+STU0184,Female,18,Some College,Yes,No,Yes,3.3,70.0,88.9,6.4,4,69.8,Pass
+STU0185,Male,18,High School,Yes,No,No,6.4,72.7,75.2,6.8,6,70.2,Pass
+STU0186,Female,18,Some College,Yes,No,Yes,4.2,73.5,62.9,5.3,7,72.1,Pass
+STU0187,Female,18,High School,Yes,Yes,Yes,7.1,73.4,57.2,6.4,4,56.3,Fail
+STU0188,Female,15,Master's,Yes,No,Yes,6.2,90.0,59.9,7.6,8,55.8,Fail
+STU0189,Female,17,High School,Yes,No,Yes,6.4,66.7,71.4,8.6,9,66.6,Pass
+STU0190,Male,18,Bachelor's,Yes,Yes,Yes,2.3,82.6,66.2,5.7,1,48.7,Fail
+STU0191,Male,17,Some College,No,Yes,No,7.4,94.6,56.1,6.6,7,73.1,Pass
+STU0192,Female,17,Bachelor's,Yes,Yes,Yes,5.5,73.8,62.5,6.8,9,61.3,Pass
+STU0193,Female,15,Bachelor's,Yes,No,No,4.3,71.4,66.2,5.3,10,55.0,Fail
+STU0194,Female,18,Bachelor's,Yes,No,No,5.3,77.2,33.1,7.7,5,40.4,Fail
+STU0195,Male,16,High School,No,No,Yes,1.4,94.2,71.9,6.1,2,56.1,Fail
+STU0196,Male,15,High School,Yes,No,Yes,5.8,82.3,50.3,6.8,10,52.5,Fail
+STU0197,Female,16,High School,Yes,No,Yes,2.9,73.6,47.7,6.5,6,38.7,Fail
+STU0198,Female,17,Master's,No,Yes,Yes,2.3,85.8,39.7,6.1,7,58.2,Fail
+STU0199,Female,17,Master's,No,Yes,Yes,2.0,66.8,38.1,7.0,2,33.0,Fail
+STU0200,Female,15,Bachelor's,Yes,No,Yes,7.2,88.2,44.7,6.7,2,52.9,Fail
+STU0201,Female,15,Bachelor's,Yes,Yes,Yes,3.7,84.9,54.4,6.6,10,62.4,Pass
+STU0202,Male,16,Bachelor's,Yes,Yes,No,8.1,76.3,94.3,6.1,10,72.0,Pass
+STU0203,Male,18,High School,No,No,No,3.9,69.9,57.1,7.4,1,50.0,Fail
+STU0204,Female,16,Master's,Yes,No,Yes,1.6,69.4,67.7,9.0,4,46.7,Fail
+STU0205,Female,15,Some College,Yes,No,No,2.8,86.4,71.0,7.2,7,64.7,Pass
+STU0206,Male,16,Some College,No,No,Yes,7.5,94.7,67.0,8.2,9,58.0,Fail
+STU0207,Male,15,Some College,Yes,No,Yes,4.7,72.4,63.8,5.3,3,59.8,Fail
+STU0208,Female,16,High School,Yes,No,No,3.9,85.5,47.1,7.2,7,56.1,Fail
+STU0209,Male,15,High School,Yes,No,Yes,5.3,55.0,86.8,5.7,7,73.6,Pass
+STU0210,Male,15,Bachelor's,Yes,No,Yes,6.0,73.0,92.1,5.2,7,76.5,Pass
+STU0211,Female,15,High School,Yes,Yes,No,7.2,79.6,39.8,6.1,2,47.9,Fail
+STU0212,Female,18,Bachelor's,Yes,No,No,7.9,69.1,49.6,8.4,6,53.2,Fail
+STU0213,Female,16,High School,Yes,No,No,4.3,68.8,60.8,8.1,2,63.3,Pass
+STU0214,Male,16,Some College,Yes,Yes,No,2.3,72.0,50.5,7.3,6,42.7,Fail
+STU0215,Female,16,Some College,No,No,No,4.2,83.5,72.6,5.2,10,51.7,Fail
+STU0216,Male,15,Some College,Yes,No,Yes,5.5,77.8,54.1,6.8,3,57.5,Fail
+STU0217,Male,16,Bachelor's,No,Yes,Yes,3.1,53.1,97.5,7.4,2,63.0,Pass
+STU0218,Female,16,Some College,Yes,Yes,Yes,3.1,54.6,82.9,7.2,6,57.0,Fail
+STU0219,Female,15,Bachelor's,No,Yes,Yes,5.7,72.7,68.2,4.8,2,48.7,Fail
+STU0220,Female,17,Some College,No,Yes,Yes,4.9,85.5,80.4,5.9,5,62.4,Pass
+STU0221,Female,15,Bachelor's,Yes,Yes,Yes,5.1,47.0,81.6,6.9,2,66.0,Pass
+STU0222,Female,16,Master's,Yes,No,No,3.5,74.0,56.5,7.6,3,54.4,Fail
+STU0223,Male,15,Bachelor's,No,Yes,No,4.5,73.7,52.8,4.4,3,58.1,Fail
+STU0224,Male,17,High School,Yes,No,No,3.2,96.7,66.2,6.8,6,59.9,Fail
+STU0225,Male,15,High School,Yes,Yes,Yes,6.8,75.4,77.9,7.2,6,68.7,Pass
+STU0226,Male,16,Some College,Yes,No,No,7.1,84.6,67.1,8.0,10,64.9,Pass
+STU0227,Female,17,Bachelor's,No,Yes,Yes,1.3,81.7,41.3,7.8,3,44.8,Fail
+STU0228,Male,18,High School,No,No,No,3.1,54.4,53.0,7.7,3,52.6,Fail
+STU0229,Female,16,Some College,No,No,Yes,2.0,89.2,63.9,6.0,1,48.6,Fail
+STU0230,Female,17,Bachelor's,Yes,No,No,3.7,82.6,63.9,4.7,7,52.6,Fail
+STU0231,Female,17,Some College,No,Yes,Yes,4.8,86.1,94.6,6.5,8,67.1,Pass
+STU0232,Female,18,Bachelor's,Yes,No,No,2.1,100.0,44.2,8.2,2,32.3,Fail
+STU0233,Female,15,High School,Yes,No,No,3.2,55.0,72.6,8.7,4,60.8,Pass
+STU0234,Female,15,High School,Yes,No,Yes,3.0,100.0,87.3,7.9,10,73.2,Pass
+STU0235,Male,16,Bachelor's,Yes,Yes,Yes,5.4,76.6,99.1,7.5,7,85.8,Pass
+STU0236,Female,18,Some College,Yes,Yes,No,5.1,83.4,58.9,7.5,8,59.0,Fail
+STU0237,Male,15,Bachelor's,Yes,No,Yes,3.6,79.5,72.4,6.3,1,69.2,Pass
+STU0238,Male,18,Some College,Yes,No,No,5.4,74.9,73.5,6.8,4,58.1,Fail
+STU0239,Female,15,High School,Yes,No,No,3.9,73.2,67.9,9.0,6,64.7,Pass
+STU0240,Male,17,Bachelor's,Yes,No,Yes,4.5,84.0,63.5,5.9,3,56.1,Fail
+STU0241,Female,15,Bachelor's,Yes,No,Yes,8.3,61.8,71.5,8.9,5,63.9,Pass
+STU0242,Female,18,Bachelor's,Yes,Yes,Yes,7.7,89.0,27.0,6.6,10,56.6,Fail
+STU0243,Female,17,Some College,Yes,No,No,2.4,75.0,75.2,8.6,9,63.5,Pass
+STU0244,Male,17,Bachelor's,Yes,Yes,Yes,6.7,66.4,66.9,5.3,3,66.7,Pass
+STU0245,Male,17,Some College,Yes,No,Yes,6.6,74.6,61.7,7.7,5,60.0,Pass
+STU0246,Female,18,High School,Yes,No,Yes,2.7,95.1,95.7,6.1,8,69.6,Pass
+STU0247,Male,16,Master's,Yes,No,No,6.6,73.6,54.9,5.3,6,77.3,Pass
+STU0248,Female,16,High School,Yes,Yes,No,8.1,84.3,59.0,7.3,4,72.6,Pass
+STU0249,Female,16,Master's,Yes,Yes,No,2.8,71.2,94.9,8.2,8,81.6,Pass
+STU0250,Female,18,Some College,No,Yes,Yes,3.2,89.1,52.5,6.0,3,49.2,Fail
+STU0251,Male,17,High School,Yes,Yes,No,7.0,88.2,56.7,5.2,3,66.6,Pass
+STU0252,Male,16,Some College,Yes,Yes,No,5.5,100.0,62.8,6.9,4,66.0,Pass
+STU0253,Female,18,Master's,Yes,No,No,6.1,77.9,77.6,6.9,9,71.4,Pass
+STU0254,Male,16,Bachelor's,Yes,Yes,No,5.7,88.0,68.1,7.7,5,63.9,Pass
+STU0255,Male,15,Bachelor's,Yes,Yes,Yes,5.8,81.2,45.6,8.1,8,55.8,Fail
+STU0256,Female,16,Bachelor's,Yes,No,Yes,2.3,95.6,57.0,6.9,6,26.3,Fail
+STU0257,Female,16,Bachelor's,Yes,No,No,7.1,71.4,55.9,9.2,3,60.1,Pass
+STU0258,Female,17,Bachelor's,Yes,No,Yes,7.3,88.9,63.8,7.3,8,61.9,Pass
+STU0259,Female,18,High School,Yes,Yes,No,4.5,77.7,71.4,6.6,9,76.5,Pass
+STU0260,Male,17,Some College,No,No,No,4.9,79.2,71.3,5.1,8,59.5,Fail
+STU0261,Female,17,High School,No,Yes,Yes,1.9,81.1,38.4,6.7,4,28.3,Fail
+STU0262,Female,17,Master's,Yes,Yes,No,6.0,83.0,81.0,6.6,6,74.0,Pass
+STU0263,Male,17,Master's,No,No,Yes,6.1,78.6,68.8,8.2,1,53.1,Fail
+STU0264,Female,17,High School,Yes,Yes,Yes,4.9,82.6,85.8,7.6,4,73.9,Pass
+STU0265,Female,16,Bachelor's,Yes,No,No,7.2,98.9,71.7,5.6,8,71.8,Pass
+STU0266,Female,17,Master's,Yes,No,No,4.3,91.8,81.5,7.2,1,74.5,Pass
+STU0267,Female,17,High School,Yes,Yes,Yes,6.1,90.4,72.0,7.8,3,59.5,Fail
+STU0268,Female,18,Bachelor's,No,No,Yes,3.0,74.5,85.2,8.8,1,62.2,Pass
+STU0269,Male,15,Master's,Yes,Yes,No,5.0,69.3,72.8,8.1,9,58.6,Fail
+STU0270,Male,16,High School,No,No,No,4.7,91.5,63.5,7.9,2,59.0,Fail
+STU0271,Female,16,Bachelor's,Yes,No,No,5.5,90.5,99.1,7.1,9,84.5,Pass
+STU0272,Female,16,Some College,No,No,Yes,4.3,97.7,78.3,7.5,4,66.3,Pass
+STU0273,Female,17,Master's,Yes,No,Yes,4.7,72.8,73.6,8.5,2,63.3,Pass
+STU0274,Female,17,Master's,Yes,Yes,Yes,6.7,77.2,45.9,5.4,4,59.5,Fail
+STU0275,Female,17,Master's,Yes,No,No,4.1,60.3,45.7,6.6,10,63.0,Pass
+STU0276,Female,18,Some College,Yes,Yes,Yes,1.8,75.3,69.4,6.1,6,54.1,Fail
+STU0277,Female,15,Master's,Yes,No,Yes,8.5,92.0,67.2,7.5,7,72.3,Pass
+STU0278,Female,17,Bachelor's,Yes,No,No,7.8,74.4,55.8,8.5,3,51.0,Fail
+STU0279,Female,15,Some College,No,Yes,Yes,2.4,87.7,67.1,6.3,3,47.1,Fail
+STU0280,Female,18,Bachelor's,Yes,No,No,6.4,77.7,88.8,4.1,10,75.7,Pass
+STU0281,Female,16,High School,Yes,Yes,No,4.0,83.9,75.4,6.5,8,73.5,Pass
+STU0282,Male,17,Bachelor's,Yes,No,No,5.5,66.2,47.9,8.1,5,49.2,Fail
+STU0283,Male,15,High School,Yes,No,Yes,5.6,81.0,63.3,7.6,4,55.2,Fail
+STU0284,Male,15,High School,Yes,No,Yes,4.5,44.1,52.9,7.5,7,45.0,Fail
+STU0285,Female,17,High School,Yes,No,No,3.4,77.8,59.2,6.7,7,47.2,Fail
+STU0286,Male,16,Bachelor's,Yes,Yes,No,3.6,60.4,58.8,5.5,9,58.5,Fail
+STU0287,Male,16,Some College,Yes,Yes,No,3.2,94.5,57.8,7.6,9,45.2,Fail
+STU0288,Female,16,Bachelor's,Yes,Yes,Yes,3.3,89.3,46.2,6.0,5,60.1,Pass
+STU0289,Male,18,High School,Yes,Yes,No,4.9,85.6,63.1,9.6,8,56.7,Fail
+STU0290,Female,15,Some College,Yes,Yes,No,3.6,98.3,56.6,7.7,10,64.0,Pass
+STU0291,Male,15,Some College,Yes,No,No,6.4,68.6,21.1,6.3,1,25.3,Fail
+STU0292,Male,15,Bachelor's,Yes,No,No,8.0,100.0,95.8,6.3,9,89.4,Pass
+STU0293,Female,18,Some College,Yes,No,No,3.8,91.2,81.3,6.9,8,71.4,Pass
+STU0294,Male,15,Bachelor's,Yes,Yes,No,5.5,77.2,59.4,6.7,6,63.8,Pass
+STU0295,Male,18,Master's,No,No,Yes,6.0,93.6,65.3,8.3,3,53.8,Fail
+STU0296,Female,16,Bachelor's,Yes,No,Yes,5.9,66.7,47.4,7.2,3,52.4,Fail
+STU0297,Female,17,High School,No,Yes,Yes,5.2,70.1,90.4,6.1,8,61.8,Pass
+STU0298,Male,15,High School,Yes,No,Yes,6.5,72.7,93.5,9.3,5,72.7,Pass
+STU0299,Female,15,Master's,Yes,No,Yes,6.0,73.7,67.4,7.1,10,74.4,Pass
+STU0300,Male,16,High School,Yes,Yes,Yes,2.5,67.3,80.4,7.9,7,69.4,Pass
+STU0301,Male,17,Master's,No,No,Yes,6.7,94.7,67.6,6.3,5,64.5,Pass
+STU0302,Female,18,Some College,Yes,No,Yes,6.8,76.9,44.9,7.4,8,45.1,Fail
+STU0303,Female,17,Master's,No,Yes,No,3.5,84.2,58.8,7.4,10,64.0,Pass
+STU0304,Female,16,Bachelor's,No,No,No,5.1,73.2,67.0,4.7,10,59.6,Fail
+STU0305,Female,16,Master's,Yes,No,Yes,6.4,58.2,58.2,9.4,4,40.7,Fail
+STU0306,Female,17,Some College,Yes,No,No,4.6,83.2,61.7,8.5,2,61.2,Pass
+STU0307,Female,18,Bachelor's,Yes,No,Yes,7.1,57.1,63.6,6.5,3,59.6,Fail
+STU0308,Male,18,Some College,Yes,No,Yes,9.7,79.2,63.8,5.7,8,77.1,Pass
+STU0309,Female,15,Some College,No,No,Yes,3.4,63.6,65.8,7.4,7,44.2,Fail
+STU0310,Male,18,Bachelor's,No,No,Yes,2.2,100.0,49.1,7.1,2,20.0,Fail
+STU0311,Male,17,Master's,Yes,Yes,No,5.6,90.9,54.2,7.4,6,63.5,Pass
+STU0312,Male,16,Master's,Yes,No,No,6.4,81.3,45.7,7.2,9,58.6,Fail
+STU0313,Male,15,Bachelor's,No,No,Yes,4.5,95.2,79.7,7.6,4,51.2,Fail
+STU0314,Female,15,Some College,Yes,No,Yes,7.9,69.8,33.4,8.7,9,42.1,Fail
+STU0315,Female,16,Some College,No,Yes,Yes,2.3,86.5,82.3,7.7,2,83.6,Pass
+STU0316,Female,18,Bachelor's,Yes,No,Yes,6.4,82.4,85.8,5.7,2,68.2,Pass
+STU0317,Male,16,High School,Yes,Yes,Yes,3.8,83.2,60.5,8.6,9,64.2,Pass
+STU0318,Male,18,High School,Yes,Yes,Yes,8.4,95.3,26.0,9.0,7,45.2,Fail
+STU0319,Male,16,Some College,Yes,Yes,No,9.0,88.8,59.6,10.0,7,52.7,Fail
+STU0320,Male,17,Some College,Yes,Yes,No,3.5,83.5,64.0,5.7,1,53.7,Fail
+STU0321,Female,18,Some College,Yes,No,Yes,3.9,60.1,49.8,7.3,6,45.0,Fail
+STU0322,Female,17,High School,Yes,No,No,6.7,68.5,57.3,4.5,7,52.1,Fail
+STU0323,Female,15,High School,Yes,Yes,Yes,4.2,78.5,88.0,7.7,6,69.6,Pass
+STU0324,Male,16,High School,No,No,Yes,4.9,81.1,75.0,6.3,6,62.1,Pass
+STU0325,Female,15,Master's,Yes,No,Yes,5.1,66.4,51.1,9.3,2,51.5,Fail
+STU0326,Female,15,Some College,Yes,No,No,1.2,100.0,41.0,6.1,6,29.8,Fail
+STU0327,Female,15,Some College,Yes,Yes,No,5.0,98.2,60.1,5.0,4,62.3,Pass
+STU0328,Female,15,Bachelor's,Yes,No,No,3.6,87.2,61.8,6.4,9,41.7,Fail
+STU0329,Male,16,High School,Yes,No,Yes,4.0,80.9,72.4,4.6,1,39.1,Fail
+STU0330,Male,15,Master's,Yes,No,No,7.9,77.5,57.0,7.9,8,70.4,Pass
+STU0331,Male,16,Bachelor's,Yes,Yes,Yes,2.5,68.6,72.7,4.5,5,63.1,Pass
+STU0332,Female,16,High School,Yes,Yes,No,6.6,80.9,94.0,7.0,1,75.2,Pass
+STU0333,Male,17,Some College,Yes,No,Yes,4.4,83.1,77.2,4.5,4,50.1,Fail
+STU0334,Male,18,Master's,Yes,No,Yes,4.4,65.1,64.3,6.6,1,50.3,Fail
+STU0335,Male,18,Master's,No,No,No,6.6,84.0,62.3,9.0,6,60.5,Pass
+STU0336,Male,16,Some College,Yes,No,No,5.7,78.1,59.6,7.4,2,42.4,Fail
+STU0337,Female,17,Bachelor's,Yes,Yes,Yes,6.1,57.1,82.7,6.0,5,65.2,Pass
+STU0338,Female,16,High School,Yes,No,No,6.9,69.7,55.6,7.0,7,61.4,Pass
+STU0339,Male,16,Master's,Yes,No,Yes,4.3,75.0,65.7,7.0,2,69.4,Pass
+STU0340,Male,16,High School,Yes,Yes,No,3.8,100.0,65.8,7.6,6,56.9,Fail
+STU0341,Female,17,Master's,Yes,No,No,2.8,86.7,57.5,5.4,6,59.0,Fail
+STU0342,Male,18,Bachelor's,No,No,No,3.3,64.0,44.4,7.7,5,27.5,Fail
+STU0343,Male,17,Bachelor's,Yes,Yes,No,10.9,85.8,69.8,4.0,5,80.8,Pass
+STU0344,Male,15,Some College,Yes,No,Yes,7.5,61.4,64.1,6.2,3,53.1,Fail
+STU0345,Male,17,High School,Yes,Yes,Yes,2.3,93.0,72.5,6.4,10,63.9,Pass
+STU0346,Female,17,High School,Yes,No,No,2.4,74.3,57.0,7.8,10,48.2,Fail
+STU0347,Female,17,High School,Yes,No,Yes,6.0,78.9,83.3,7.0,2,77.0,Pass
+STU0348,Male,17,High School,Yes,No,Yes,6.1,95.9,51.8,5.3,7,46.9,Fail
+STU0349,Male,18,Bachelor's,Yes,No,Yes,6.1,64.6,90.7,5.8,1,75.6,Pass
+STU0350,Female,15,Some College,No,Yes,Yes,4.5,63.2,38.8,7.2,6,41.8,Fail
+STU0351,Female,18,High School,Yes,No,No,4.7,73.0,71.5,6.9,6,58.2,Fail
+STU0352,Female,18,Master's,Yes,No,Yes,5.7,92.5,72.1,6.3,3,64.0,Pass
+STU0353,Female,17,Master's,Yes,Yes,No,5.2,61.8,53.1,6.4,2,48.3,Fail
+STU0354,Male,16,Master's,Yes,No,Yes,1.0,46.0,71.4,7.8,2,52.2,Fail
+STU0355,Male,16,Master's,Yes,No,Yes,4.5,74.6,84.2,6.4,9,70.3,Pass
+STU0356,Female,18,High School,Yes,Yes,Yes,3.3,86.6,31.7,6.9,5,42.3,Fail
+STU0357,Male,18,Some College,Yes,No,Yes,5.4,94.4,72.5,9.6,7,66.6,Pass
+STU0358,Female,17,Bachelor's,No,No,Yes,11.0,74.4,27.6,5.3,5,55.8,Fail
+STU0359,Female,18,Bachelor's,Yes,Yes,No,5.7,75.1,50.5,4.8,7,63.4,Pass
+STU0360,Female,17,High School,Yes,No,Yes,4.4,93.8,89.4,7.9,4,60.5,Pass
+STU0361,Male,16,Bachelor's,No,Yes,No,6.8,57.6,56.3,6.2,8,65.9,Pass
+STU0362,Female,16,High School,Yes,Yes,Yes,6.0,75.3,47.4,6.6,10,45.5,Fail
+STU0363,Male,15,High School,Yes,Yes,Yes,5.8,82.3,62.0,6.1,10,66.9,Pass
+STU0364,Female,16,Some College,Yes,No,No,6.2,85.4,96.0,6.7,7,82.0,Pass
+STU0365,Female,18,Bachelor's,Yes,No,Yes,9.1,73.9,37.5,8.9,10,41.5,Fail
+STU0366,Male,16,Bachelor's,Yes,Yes,Yes,2.7,80.4,49.2,8.0,5,51.2,Fail
+STU0367,Female,17,High School,No,No,Yes,5.9,50.1,87.5,8.0,6,62.8,Pass
+STU0368,Female,16,Master's,Yes,No,Yes,3.1,72.1,92.9,5.3,5,63.5,Pass
+STU0369,Male,15,Some College,Yes,Yes,No,6.1,85.4,63.4,5.6,7,73.8,Pass
+STU0370,Male,16,High School,Yes,No,Yes,3.2,68.2,46.4,4.0,2,34.8,Fail
+STU0371,Male,17,Master's,Yes,No,No,4.2,80.7,96.4,6.0,5,68.1,Pass
+STU0372,Male,17,Master's,Yes,No,No,4.4,85.4,88.9,8.1,10,75.7,Pass
+STU0373,Male,18,Master's,Yes,No,Yes,7.0,75.9,75.2,7.6,3,74.5,Pass
+STU0374,Female,16,Bachelor's,No,No,No,6.8,82.0,52.8,6.7,9,55.8,Fail
+STU0375,Male,17,Bachelor's,Yes,No,Yes,2.5,68.4,64.3,7.0,6,63.0,Pass
+STU0376,Male,15,Bachelor's,Yes,No,No,5.1,77.5,62.6,6.2,10,64.5,Pass
+STU0377,Female,18,High School,Yes,No,Yes,3.6,87.3,70.0,7.2,3,38.9,Fail
+STU0378,Male,15,Some College,Yes,Yes,No,2.5,81.9,86.8,7.9,7,64.2,Pass
+STU0379,Female,16,Some College,Yes,No,Yes,4.6,73.0,78.2,5.1,4,57.2,Fail
+STU0380,Male,16,Some College,Yes,No,Yes,4.4,82.7,48.8,7.4,3,51.9,Fail
+STU0381,Male,16,Bachelor's,No,Yes,No,9.9,88.6,85.6,8.1,8,62.2,Pass
+STU0382,Female,18,Some College,Yes,Yes,No,5.9,55.4,69.7,6.5,4,82.7,Pass
+STU0383,Female,17,High School,Yes,No,Yes,2.2,93.9,75.3,7.8,1,60.2,Pass
+STU0384,Female,18,High School,No,No,Yes,3.9,76.0,87.0,10.0,6,66.6,Pass
+STU0385,Female,15,Bachelor's,No,No,No,7.0,85.1,48.3,6.9,10,65.4,Pass
+STU0386,Female,18,High School,Yes,No,No,9.2,94.4,64.5,7.5,1,83.2,Pass
+STU0387,Male,15,Master's,Yes,Yes,No,1.8,63.5,57.0,6.1,5,58.7,Fail
+STU0388,Male,18,Some College,Yes,No,No,1.2,71.5,41.5,7.2,7,46.6,Fail
+STU0389,Female,17,Some College,No,Yes,No,8.7,76.5,70.2,7.6,6,70.5,Pass
+STU0390,Female,15,Bachelor's,No,No,No,5.8,70.6,100.0,7.2,2,73.2,Pass
+STU0391,Female,16,Bachelor's,Yes,No,Yes,3.3,100.0,37.4,5.8,4,38.9,Fail
+STU0392,Male,16,Some College,No,No,Yes,6.1,69.7,64.5,7.2,2,49.0,Fail
+STU0393,Male,18,Bachelor's,Yes,No,No,1.0,73.3,74.6,8.8,1,49.1,Fail
+STU0394,Female,16,Bachelor's,Yes,Yes,No,5.0,82.5,66.8,7.5,3,51.9,Fail
+STU0395,Male,15,Some College,Yes,No,Yes,5.7,65.6,63.3,8.2,3,56.3,Fail
+STU0396,Female,16,Master's,No,No,Yes,6.8,75.3,45.5,6.7,7,39.7,Fail
+STU0397,Female,17,Bachelor's,Yes,No,No,3.0,83.8,68.5,7.9,1,57.4,Fail
+STU0398,Male,17,Bachelor's,No,Yes,Yes,5.2,76.0,53.6,7.3,9,56.6,Fail
+STU0399,Female,18,Master's,No,No,Yes,3.1,78.9,32.2,5.9,6,39.7,Fail
+STU0400,Female,15,Master's,Yes,No,Yes,5.5,73.6,82.9,7.4,4,65.9,Pass
+STU0401,Male,17,Bachelor's,Yes,Yes,Yes,3.2,61.8,79.4,5.8,3,87.6,Pass
+STU0402,Female,17,Bachelor's,Yes,Yes,Yes,4.2,83.9,65.8,6.2,3,71.0,Pass
+STU0403,Female,15,Bachelor's,Yes,No,Yes,3.0,100.0,68.4,7.2,2,47.3,Fail
+STU0404,Female,16,Bachelor's,Yes,No,Yes,6.3,80.2,81.1,7.4,2,70.6,Pass
+STU0405,Male,16,Bachelor's,Yes,Yes,No,6.7,82.7,68.4,5.6,10,64.7,Pass
+STU0406,Female,18,Bachelor's,No,Yes,Yes,4.5,88.3,78.6,8.3,5,59.4,Fail
+STU0407,Male,16,High School,Yes,Yes,No,5.1,64.8,60.5,7.7,9,48.3,Fail
+STU0408,Male,15,Master's,Yes,Yes,No,2.1,100.0,84.7,6.2,2,71.1,Pass
+STU0409,Female,17,Master's,Yes,No,Yes,4.4,82.4,69.8,5.2,2,54.4,Fail
+STU0410,Male,16,High School,Yes,No,No,4.9,99.6,67.9,6.8,6,67.9,Pass
+STU0411,Male,18,Bachelor's,Yes,No,Yes,10.2,71.2,45.9,6.5,10,69.7,Pass
+STU0412,Female,16,High School,Yes,No,No,2.8,100.0,69.3,7.1,2,65.8,Pass
+STU0413,Female,15,Some College,No,Yes,Yes,7.9,89.3,52.5,6.6,4,51.7,Fail
+STU0414,Female,18,Bachelor's,Yes,No,No,7.0,86.6,55.4,4.6,6,62.2,Pass
+STU0415,Female,16,High School,No,No,No,5.6,82.8,52.8,6.5,5,55.0,Fail
+STU0416,Male,18,Bachelor's,No,No,Yes,8.5,77.0,49.0,6.6,1,50.2,Fail
+STU0417,Male,15,Bachelor's,Yes,No,Yes,5.7,94.4,96.9,7.8,6,72.6,Pass
+STU0418,Male,17,Some College,No,Yes,No,5.8,81.7,85.0,6.2,1,81.1,Pass
+STU0419,Female,15,High School,Yes,No,No,4.9,56.4,93.8,9.0,3,71.0,Pass
+STU0420,Female,15,Some College,No,Yes,Yes,7.4,66.6,46.7,4.7,10,59.9,Fail
+STU0421,Female,15,Bachelor's,Yes,No,No,7.2,77.8,66.1,8.6,5,58.4,Fail
+STU0422,Female,15,Master's,No,Yes,Yes,3.7,83.7,45.6,6.7,10,42.5,Fail
+STU0423,Male,17,Bachelor's,No,Yes,No,2.4,79.3,54.6,8.0,5,45.9,Fail
+STU0424,Female,17,Some College,No,No,Yes,4.6,94.6,51.2,7.1,10,50.9,Fail
+STU0425,Male,18,Bachelor's,No,Yes,No,3.4,56.6,83.6,8.4,6,57.3,Fail
+STU0426,Female,16,Some College,Yes,No,Yes,4.9,81.7,59.1,6.5,10,57.1,Fail
+STU0427,Male,17,Bachelor's,Yes,Yes,Yes,7.5,58.2,81.0,5.7,8,61.0,Pass
+STU0428,Female,17,High School,Yes,No,Yes,4.1,89.1,74.1,8.7,5,52.3,Fail
+STU0429,Male,16,Bachelor's,Yes,No,Yes,4.9,78.9,99.6,6.9,1,79.7,Pass
+STU0430,Male,17,Some College,Yes,No,Yes,5.1,85.0,42.8,7.3,5,52.4,Fail
+STU0431,Male,15,Master's,Yes,Yes,Yes,6.7,69.6,83.9,8.5,3,72.5,Pass
+STU0432,Female,15,Some College,No,Yes,No,1.0,95.4,82.2,5.8,4,51.5,Fail
+STU0433,Female,16,Bachelor's,Yes,Yes,Yes,3.8,92.5,50.4,7.7,8,47.3,Fail
+STU0434,Male,18,Master's,No,Yes,Yes,5.4,87.0,80.1,6.3,7,68.5,Pass
+STU0435,Male,18,High School,Yes,No,Yes,7.4,78.4,70.0,6.8,5,69.1,Pass
+STU0436,Female,16,Master's,No,No,Yes,4.0,87.0,61.6,7.1,2,61.7,Pass
+STU0437,Male,16,Bachelor's,No,No,Yes,1.2,71.5,52.6,5.2,6,38.5,Fail
+STU0438,Female,15,High School,Yes,No,Yes,6.2,90.3,54.2,6.1,6,45.5,Fail
+STU0439,Female,18,Some College,Yes,No,Yes,3.7,99.8,95.7,8.6,10,77.7,Pass
+STU0440,Male,17,Bachelor's,No,No,Yes,2.6,92.8,65.0,8.1,10,50.1,Fail
+STU0441,Male,15,High School,Yes,Yes,Yes,3.8,71.2,76.7,6.9,6,58.9,Fail
+STU0442,Female,16,Bachelor's,Yes,No,No,4.6,84.3,53.1,7.3,9,65.7,Pass
+STU0443,Male,18,Some College,Yes,No,Yes,3.8,64.5,53.3,6.6,8,56.3,Fail
+STU0444,Male,17,Bachelor's,Yes,No,Yes,1.0,86.9,81.2,8.6,8,63.6,Pass
+STU0445,Female,17,High School,Yes,Yes,No,6.8,85.4,44.8,6.8,1,41.6,Fail
+STU0446,Female,15,Master's,Yes,No,Yes,7.5,57.6,58.8,7.3,5,62.8,Pass
+STU0447,Female,18,Master's,Yes,No,No,6.3,66.1,65.5,8.4,7,72.8,Pass
+STU0448,Female,18,Master's,Yes,No,Yes,2.7,76.6,66.7,6.1,6,53.9,Fail
+STU0449,Male,16,Bachelor's,No,No,No,4.6,76.4,62.3,8.9,5,66.7,Pass
+STU0450,Male,18,High School,Yes,Yes,No,5.0,65.5,70.9,5.2,8,72.6,Pass
+STU0451,Female,18,Bachelor's,No,No,Yes,6.2,84.7,75.4,9.0,3,78.7,Pass
+STU0452,Female,15,High School,Yes,Yes,No,6.3,83.0,76.0,6.6,6,71.0,Pass
+STU0453,Male,18,High School,Yes,No,Yes,3.5,77.7,50.2,6.7,5,50.9,Fail
+STU0454,Female,17,Some College,Yes,Yes,Yes,5.2,70.9,60.7,4.7,8,70.1,Pass
+STU0455,Male,15,Some College,Yes,No,No,5.9,92.6,82.9,6.5,4,72.5,Pass
+STU0456,Female,15,Bachelor's,Yes,No,No,7.9,99.9,78.4,5.8,8,70.4,Pass
+STU0457,Male,16,Bachelor's,Yes,Yes,Yes,6.4,74.2,44.4,6.3,10,53.0,Fail
+STU0458,Male,18,Some College,Yes,No,Yes,6.6,72.7,70.3,6.8,2,63.5,Pass
+STU0459,Male,16,Some College,Yes,Yes,Yes,5.2,85.9,35.3,8.1,9,39.1,Fail
+STU0460,Male,17,Master's,Yes,No,Yes,7.8,75.7,65.7,7.2,9,67.5,Pass
+STU0461,Male,15,Some College,Yes,No,No,5.8,78.3,93.5,7.4,10,85.1,Pass
+STU0462,Female,15,Some College,Yes,No,Yes,3.3,88.9,50.8,5.7,10,32.4,Fail
+STU0463,Female,15,High School,No,Yes,Yes,7.8,57.1,52.5,5.9,6,67.6,Pass
+STU0464,Female,17,Bachelor's,Yes,No,Yes,6.4,95.8,76.5,9.2,4,78.8,Pass
+STU0465,Female,17,Bachelor's,Yes,No,Yes,4.1,80.9,41.9,6.1,4,41.5,Fail
+STU0466,Male,16,High School,No,Yes,Yes,4.0,75.1,55.5,9.0,6,56.6,Fail
+STU0467,Male,16,High School,Yes,No,No,5.6,78.9,73.9,6.7,5,62.3,Pass
+STU0468,Female,16,Bachelor's,Yes,Yes,No,5.9,79.5,55.5,7.0,6,69.7,Pass
+STU0469,Male,18,Bachelor's,No,No,No,5.4,59.2,61.5,8.3,7,64.3,Pass
+STU0470,Female,15,Some College,Yes,Yes,Yes,5.6,97.9,76.2,8.5,7,59.7,Fail
+STU0471,Male,15,Master's,Yes,No,No,8.4,80.5,71.3,6.9,9,77.5,Pass
+STU0472,Female,16,High School,Yes,No,No,7.1,85.3,69.0,6.5,8,63.1,Pass
+STU0473,Male,15,Some College,Yes,Yes,No,5.4,91.4,59.9,6.9,6,61.2,Pass
+STU0474,Female,16,Master's,Yes,Yes,Yes,6.9,67.7,70.6,7.4,6,64.4,Pass
+STU0475,Female,18,Some College,Yes,Yes,Yes,2.9,85.7,63.1,8.1,5,70.7,Pass
+STU0476,Female,18,Bachelor's,Yes,No,Yes,5.8,76.8,71.9,7.0,1,70.5,Pass
+STU0477,Male,17,Some College,Yes,Yes,Yes,8.6,90.2,57.5,7.7,9,61.6,Pass
+STU0478,Female,18,Some College,No,No,Yes,4.6,54.5,62.3,9.0,9,44.0,Fail
+STU0479,Female,16,Master's,No,Yes,Yes,3.3,78.8,50.2,7.5,9,50.2,Fail
+STU0480,Female,18,Some College,Yes,Yes,Yes,3.7,72.8,64.5,7.4,8,62.7,Pass
+STU0481,Female,17,Master's,Yes,No,No,2.8,85.2,52.8,5.2,10,54.3,Fail
+STU0482,Female,15,High School,Yes,Yes,Yes,3.4,85.6,48.3,4.0,3,56.3,Fail
+STU0483,Male,16,High School,Yes,No,Yes,4.3,71.5,68.9,7.5,1,61.3,Pass
+STU0484,Female,15,High School,Yes,No,No,2.2,71.5,68.2,6.9,8,61.4,Pass
+STU0485,Female,17,Bachelor's,Yes,No,No,5.0,78.7,76.7,6.4,7,68.5,Pass
+STU0486,Female,17,Some College,No,No,No,6.8,69.2,58.5,7.3,5,44.4,Fail
+STU0487,Male,17,Master's,Yes,No,No,3.2,90.1,71.1,6.9,10,62.0,Pass
+STU0488,Male,15,Some College,Yes,Yes,Yes,8.0,75.6,73.3,8.4,7,80.9,Pass
+STU0489,Female,15,Master's,Yes,Yes,No,6.0,45.1,71.7,7.1,10,68.6,Pass
+STU0490,Female,15,High School,Yes,Yes,Yes,7.1,75.5,52.6,6.1,4,60.6,Pass
+STU0491,Male,15,Master's,No,No,Yes,3.7,67.5,67.2,8.2,9,56.5,Fail
+STU0492,Female,17,Bachelor's,Yes,Yes,Yes,6.7,60.4,70.5,6.7,10,61.1,Pass
+STU0493,Male,17,Bachelor's,No,No,Yes,2.8,65.2,65.1,7.6,2,49.7,Fail
+STU0494,Male,16,Bachelor's,Yes,No,Yes,6.8,81.3,33.7,6.4,9,51.6,Fail
+STU0495,Male,16,Bachelor's,Yes,No,No,5.3,95.9,67.4,6.2,9,58.8,Fail
+STU0496,Male,15,Bachelor's,Yes,No,No,6.1,83.8,98.2,7.1,5,76.7,Pass
+STU0497,Female,18,High School,Yes,Yes,No,2.6,72.7,59.6,7.0,1,42.3,Fail
+STU0498,Male,18,High School,Yes,No,Yes,3.2,85.5,54.1,7.6,7,58.5,Fail
+STU0499,Female,17,Master's,No,No,No,6.2,74.5,70.6,6.7,10,63.7,Pass
+STU0500,Female,17,Bachelor's,Yes,Yes,No,3.1,71.7,69.7,4.8,10,73.3,Pass
